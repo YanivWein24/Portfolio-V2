@@ -4,7 +4,17 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useSpring, animated } from "@react-spring/web";
 import { Link } from "react-scroll";
 import { TypeAnimation } from "react-type-animation";
-import { ArrowDown, Github, Linkedin, Mail, Eye, Download } from "lucide-react";
+import {
+  ArrowDown,
+  Github,
+  Linkedin,
+  Mail,
+  Eye,
+  Download,
+  Atom,
+  Server,
+  Database
+} from "lucide-react";
 import usePdfViewer from "@hooks/usePdfViewer";
 import { Button, ButtonLink, ButtonScrollLink } from "@components/UI/Button";
 import SocialIconBtn from "@components/UI/SocialIconBtn";
@@ -481,7 +491,7 @@ function Hero() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 1.1, duration: 0.5 }}
             >
-              ⚛️ React & Next.js
+              <Atom size={14} /> React & Next.js
             </TechBadge>
             <TechBadge
               style={{ bottom: "18%", left: "0%" }}
@@ -489,7 +499,7 @@ function Hero() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 1.3, duration: 0.5 }}
             >
-              🟢 Node.js + TypeScript
+              <Server size={14} /> Node.js + TypeScript
             </TechBadge>
             <TechBadge
               style={{ bottom: "0%", right: "5%" }}
@@ -497,7 +507,7 @@ function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.5, duration: 0.5 }}
             >
-              🗄️ MongoDB · Redis · Kafka
+              <Database size={14} /> MongoDB · Redis · Kafka
             </TechBadge>
           </ImageSide>
         </Grid>
