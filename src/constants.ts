@@ -8,8 +8,6 @@ const Text = {
     "I'm a Full-Stack Developer building production web applications end-to-end with React, Node.js, and TypeScript. I focus on clean architecture, type safety, and pragmatic engineering that ships. I collaborate closely with design, product, and QA to turn ideas into reliable, maintainable software.",
   alwaysDiscovering:
     "I turn project feedback into better abstractions, cleaner code, stronger automation, and faster delivery — without sacrificing maintainability. Each release carries lessons forward, steadily improving performance, reliability, and developer experience.",
-  yearsOfExperience:
-    "Over the last 3+ years I've shipped production features across React, Node.js, TypeScript, MongoDB, Redis, Kafka, and microservices — working closely with engineers, designers, QA, and PMs. Every project has been a chance to grow and raise the bar.",
   contactIntro:
     "If you came all this way, you probably liked what you've seen.",
   contactBold: "Let's talk — I'd love to hear from you.",

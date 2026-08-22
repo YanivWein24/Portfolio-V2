@@ -69,7 +69,7 @@ const Grid = styled.div.attrs({ className: "AboutGrid" })`
   `}
 
   ${MaxWidth.sm`
-    gap: ${theme.spacing.xl};
+    gap: ${theme.spacing["3xl"]};
   `}
 `;
 
@@ -91,33 +91,6 @@ const Divider = styled.div.attrs({ className: "AboutDivider" })`
   background: linear-gradient(90deg, ${theme.colors.primary}, transparent);
   border-radius: 2px;
   margin: ${theme.spacing.md} 0;
-`;
-
-const HighlightBox = styled(motion.div).attrs({ className: "HighlightBox" })`
-  padding: ${theme.spacing.xl};
-  background: linear-gradient(
-    135deg,
-    rgba(var(--primary-rgb), 0.08),
-    rgba(var(--accent-alt-rgb), 0.05)
-  );
-  border: 1px solid rgba(var(--primary-rgb), 0.2);
-  border-radius: ${theme.borderRadius.lg};
-  font-size: ${theme.typography.fontSizes.md};
-  color: ${theme.colors.text.secondary};
-  line-height: ${theme.typography.lineHeights.relaxed};
-  position: relative;
-
-  &::before {
-    content: '"';
-    position: absolute;
-    top: -10px;
-    left: 20px;
-    font-size: 5rem;
-    line-height: 1;
-    color: ${theme.colors.primary};
-    opacity: 0.25;
-    font-family: Georgia, serif;
-  }
 `;
 
 const StatsCol = styled(motion.div).attrs({ className: "AboutStatsCol" })`
@@ -304,13 +277,6 @@ function About() {
               <BodyText>{Text.aboutMe}</BodyText>
               <Divider />
               <BodyText>{Text.alwaysDiscovering}</BodyText>
-              <HighlightBox
-                initial={{ opacity: 0, y: 20 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.6, delay: 0.4 }}
-              >
-                {Text.yearsOfExperience}
-              </HighlightBox>
             </TextCol>
 
             <StatsCol
