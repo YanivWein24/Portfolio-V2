@@ -13,8 +13,7 @@ const projects: Project[] = [
     links: [
       "https://github.com/YanivWein24/Similarity-API-Next.js",
       "https://similarity-api-next.vercel.app",
-    ],
-    featured: true,
+    ]
   },
   {
     name: "Post It",
@@ -28,8 +27,7 @@ const projects: Project[] = [
     links: [
       "https://github.com/YanivWein24/Post-It-Next.js",
       "https://post-it-next-js.vercel.app/",
-    ],
-    featured: true,
+    ]
   },
   {
     name: "Get Jokes",
@@ -40,8 +38,7 @@ const projects: Project[] = [
       "https://user-images.githubusercontent.com/97472180/211169602-9b7471de-dd74-4d04-adf8-2bc5ba27a4f3.gif",
     ],
     tools: ["React", "Redux", "Node.js", "Express", "MongoDB", "OAuth2.0", "Bcrypt"],
-    links: ["https://github.com/YanivWein24/Get-Jokes", "https://get-jokes.onrender.com/"],
-    featured: true,
+    links: ["https://github.com/YanivWein24/Get-Jokes", "https://get-jokes.onrender.com/"]
   },
   {
     name: "IP Tracker",

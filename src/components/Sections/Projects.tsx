@@ -97,24 +97,6 @@ const Card = styled(motion.div).attrs({ className: "ProjectCard" })`
   }
 `;
 
-const FeaturedBadge = styled.span.attrs({ className: "FeaturedBadge" })`
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  z-index: 2;
-  padding: 4px 12px;
-  border-radius: ${theme.borderRadius.full};
-  font-size: ${theme.typography.fontSizes.xs};
-  font-weight: ${theme.typography.fontWeights.bold};
-  background: linear-gradient(
-    135deg,
-    ${theme.colors.primary},
-    ${theme.colors.accent}
-  );
-  color: #fff;
-  letter-spacing: 0.5px;
-`;
-
 const ImageCarousel = styled.div.attrs({ className: "ProjectImageCarousel" })`
   position: relative;
   height: 200px;
@@ -270,7 +252,6 @@ function ProjectCardInner({ project }: ProjectCardInnerProps) {
 
   return (
     <Card variants={cardVariants}>
-      {project.featured && <FeaturedBadge>Featured</FeaturedBadge>}
       <ImageCarousel>
         <AnimatePresence mode="wait">
           <CarouselImg
