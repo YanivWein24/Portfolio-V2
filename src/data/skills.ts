@@ -141,7 +141,7 @@ const skills: SkillSet = {
     {
       name: "Linux",
       color: "#f5be04",
-      img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/1200px-Tux.svg.png"
+      img: "https://www.freepnglogos.com/uploads/linux-png/file-icons-flat-linux-svg-wikimedia-commons-6.png"
     },
     {
       name: "Postman",

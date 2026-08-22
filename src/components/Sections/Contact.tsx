@@ -89,7 +89,7 @@ const Grid = styled.div.attrs({ className: "ContactGrid" })`
   `}
 
   ${MaxWidth.sm`
-    gap: ${theme.spacing.lg};
+    gap: ${theme.spacing.xl};
   `}
 `;
 
