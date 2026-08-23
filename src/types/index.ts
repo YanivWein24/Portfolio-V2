@@ -4,7 +4,6 @@ export interface Project {
   image: string[];
   tools: string[];
   links: string[];
-  featured?: boolean;
 }
 
 export interface TimelineEntry {
