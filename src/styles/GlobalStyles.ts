@@ -160,6 +160,10 @@ const GlobalStyles = createGlobalStyle`
     main > section {
       scroll-snap-align: start;
     }
+    /* Footer sits outside main; without its own snap point, proximity snapping pulls back to previous section */
+    footer {
+      scroll-snap-align: end;
+    }
   }
 
   /* Ensure all sections have minimum height */
