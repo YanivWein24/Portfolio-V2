@@ -223,10 +223,21 @@ const CardBodyInner = styled.div.attrs({ className: "TimelineCardBodyInner" })`
   gap: ${theme.spacing.md};
 `;
 
-const Description = styled.p.attrs({ className: "TimelineDescription" })`
+const Highlights = styled.ul.attrs({ className: "TimelineHighlights" })`
+  display: flex;
+  flex-direction: column;
+  gap: ${theme.spacing.sm};
+  padding-left: ${theme.spacing.lg};
+`;
+
+const Highlight = styled.li.attrs({ className: "TimelineHighlight" })`
   font-size: ${theme.typography.fontSizes.md};
   color: ${theme.colors.text.secondary};
   line-height: ${theme.typography.lineHeights.relaxed};
+
+  &::marker {
+    color: ${theme.colors.primary};
+  }
 `;
 
 const TechList = styled.div.attrs({ className: "TimelineTechList" })`
@@ -398,7 +409,11 @@ function Experience() {
                                 loading="lazy"
                               />
                             )}
-                            <Description>{entry.text}</Description>
+                            <Highlights>
+                              {entry.highlights.map((highlight) => (
+                                <Highlight key={highlight}>{highlight}</Highlight>
+                              ))}
+                            </Highlights>
                             {entry.technologies && (
                               <TechList>
                                 {entry.technologies.map((tech) => (

@@ -15,7 +15,12 @@ const skills: SkillSet = {
     {
       name: "React",
       color: "#53d2fa",
-      img: "https://cdn4.iconfinder.com/data/icons/logos-3/600/React.js_logo-512.png"
+      img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    {
+      name: "React Native & Expo",
+      color: "#61dafb",
+      img: "https://www.svgrepo.com/show/373591/expo.svg"
     },
     {
       name: "Next.js",
@@ -23,7 +28,7 @@ const skills: SkillSet = {
       img: "https://cdn.cdnlogo.com/logos/n/80/next-js.svg"
     },
     {
-      name: "React Query",
+      name: "TanStack Query",
       color: "#ff4154",
       img: "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/2/react-query-icon-xjukes5xosrrwg3y3ics1f.png/react-query-icon-2dw36yx2b016w37mbipyn.png?_a=DATAg1AAZAA0"
     },
@@ -85,6 +90,11 @@ const skills: SkillSet = {
       img: "https://svn.apache.org/repos/asf/kafka/site/logos/originals/png/ICON%20-%20Black%20on%20Transparent.png"
     },
     {
+      name: "GCP",
+      color: "#4285f4",
+      img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Google_Cloud_icon_%282026%29.svg/3840px-Google_Cloud_icon_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    },
+    {
       name: "Socket.IO",
       color: "#888",
       img: "https://upload.wikimedia.org/wikipedia/commons/9/96/Socket-io.svg"
@@ -103,7 +113,7 @@ const skills: SkillSet = {
       name: "Swagger",
       color: "#133b47",
       img: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/swagger.png"
-    }
+    },
   ],
   crm: [
     {
@@ -157,6 +167,16 @@ const skills: SkillSet = {
       name: "Python",
       color: "#4182b3",
       img: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/3840px-Python-logo-notext.svg.png"
+    },
+    {
+      name: "Docker",
+      color: "#2496ed",
+      img: "https://www.svgrepo.com/show/331370/docker.svg"
+    },
+    {
+      name: "Figma",
+      color: "#a259ff",
+      img: "https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg"
     }
   ]
 };

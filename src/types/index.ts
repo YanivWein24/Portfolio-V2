@@ -9,7 +9,7 @@ export interface Project {
 export interface TimelineEntry {
   header: string;
   subHeader: string;
-  text: string;
+  highlights: string[];
   date: string;
   type: "work" | "school" | "military";
   technologies?: string[];
